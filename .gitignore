@@ -1,0 +1,6 @@
+﻿crowd_detection/csrnet_shanghaitech_partB.pth
+crowd_detection/yolov8l.pt
+crowd_detection/yolov8x.pt
+__pycache__/
+*.pyc
+Thumbs.db
